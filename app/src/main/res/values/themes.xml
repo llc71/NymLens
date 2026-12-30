@@ -1,0 +1,8 @@
+<resources>
+    <!-- Before Android 12 the window shows the brand background with the lens centred while the app starts. -->
+    <style name="Theme.NymLens" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_legacy</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
