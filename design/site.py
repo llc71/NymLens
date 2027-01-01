@@ -15,9 +15,9 @@ APK = sys.argv[1] if len(sys.argv) > 1 else '/workspace/work/release/NymLens-v1.
 CERT = '42a71ca8d059f63c3217782e3cc1ae13b80e500d11c772afcf7005b446701679'
 data = open(APK, 'rb').read()
 SIZE = len(data); SHA = hashlib.sha256(data).hexdigest(); MB = '%.1f MB' % (SIZE / 1048576)
-REPO = 'https://github.com/ThePrime30/NymLens'
+REPO = 'https://github.com/llc71/NymLens'
 DL = '%s/releases/download/v%s/NymLens-v%s.apk' % (REPO, VERSION, VERSION)
-SITE = 'https://theprime30.github.io/NymLens/'
+SITE = 'https://llc71.github.io/NymLens/'
 DESC = ('NymLens is a free, private Android app that reads text from photos and translates it on your phone, '
         'offline after a one-time language download. Copy, share or search the text. No ads, no trackers.')
 TITLE = 'NymLens — Read and Translate Text from Photos on Android (Offline)'
@@ -65,19 +65,19 @@ FAQ = [
 ]
 APPS = [
     ('nymbrows', 'NymBrows', 'Fast, private Android browser: ad and tracker blocking, translator, HLS video downloads, PiP and a liquid-glass design.',
-     'https://github.com/ThePrime30/NymBrows/releases/download/v1.5.4/NymBrows-v1.5.4.apk', 'Download v1.5.4', 'https://theprime30.github.io/NymBrows/', 'https://github.com/ThePrime30/NymBrows'),
+     'https://github.com/llc71/NymBrows/releases/download/v1.5.4/NymBrows-v1.5.4.apk', 'Download v1.5.4', 'https://llc71.github.io/NymBrows/', 'https://github.com/llc71/NymBrows'),
     ('nymboard', 'NymBoard', 'Private multi-language keyboard with no internet permission: a glass design, cursor control and clipboard pins.',
-     'https://github.com/ThePrime30/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk', 'Download v1.0.8', 'https://theprime30.github.io/NymBoard/', 'https://github.com/ThePrime30/NymBoard'),
+     'https://github.com/llc71/NymBoard/releases/download/v1.0.8/NymBoard-v1.0.8.apk', 'Download v1.0.8', 'https://llc71.github.io/NymBoard/', 'https://github.com/llc71/NymBoard'),
     ('nymrec', 'NymRec', 'High-refresh-rate screen recorder: up to 144 fps through Shizuku, root or ADB, with internal audio and a floating bubble.',
-     'https://github.com/ThePrime30/NymRec/releases/download/v1.2.1/NymRec-v1.2.1.apk', 'Download v1.2.1', 'https://theprime30.github.io/NymRec/', 'https://github.com/ThePrime30/NymRec'),
+     'https://github.com/llc71/NymRec/releases/download/v1.2.1/NymRec-v1.2.1.apk', 'Download v1.2.1', 'https://llc71.github.io/NymRec/', 'https://github.com/llc71/NymRec'),
     ('eveai', 'eveAI', 'Free AI, no API key needed: answers with live web search and numbered sources. Send a photo and ask about it.',
-     'https://github.com/ThePrime30/eveAI/releases/download/v2/eveAI-version-2.apk', 'Download version 2', 'https://theprime30.github.io/eveAI/', 'https://github.com/ThePrime30/eveAI'),
+     'https://github.com/llc71/eveAI/releases/download/v2/eveAI-version-2.apk', 'Download version 2', 'https://llc71.github.io/eveAI/', 'https://github.com/llc71/eveAI'),
 ]
 
 ld = ('{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NymLens", "description": "%s", "url": "%s", '
       '"inLanguage": "en", "operatingSystem": "Android 8.0 (API 26) or later", "applicationCategory": "UtilitiesApplication", '
       '"softwareVersion": "%s", "fileSize": "%s", "downloadUrl": "%s", "license": "https://www.gnu.org/licenses/gpl-3.0.html", '
-      '"offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "ThePrime30"}, "image": "%sassets/logo-512.png"}') % (
+      '"offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "llc71"}, "image": "%sassets/logo-512.png"}') % (
     DESC, SITE, VERSION, MB, DL, SITE)
 
 head = '''<!doctype html>
@@ -87,8 +87,8 @@ head = '''<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{T}</title>
 <meta name="description" content="{D}">
-<meta name="keywords" content="NymLens, NymLens APK, text from photo, image to text, OCR app Android, offline translator, translate photo text, copy text from image, ThePrime30">
-<meta name="author" content="ThePrime30">
+<meta name="keywords" content="NymLens, NymLens APK, text from photo, image to text, OCR app Android, offline translator, translate photo text, copy text from image, llc71">
+<meta name="author" content="llc71">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -215,11 +215,11 @@ body = '''<body>{SPRITE}
 <div class="fgrid">
 <div class="fbrand"><a class="brand" href="./"><img src="assets/brand-n.webp" width="30" height="30" alt="Nym N logo" loading="lazy"><span class="wm">Nym</span></a><p>Free Android apps. No ads, no tracking.</p>
 <div class="fsocial"><a href="https://www.instagram.com/_vexo69/" rel="noopener me" aria-label="Instagram @_vexo69">{IIG}</a><a href="https://x.com/xos71" rel="noopener me" aria-label="X @xos71">{IX}</a><a href="{MAIL}" aria-label="Email xos71@hotmail.com">{IMAIL}</a><a href="{REPO}" rel="noopener" aria-label="NymLens on GitHub">{IGH}</a></div></div>
-<nav aria-label="More from Nym"><h3>More from Nym</h3><ul><li><a href="https://theprime30.github.io/NymBrows/">NymBrows</a></li><li><a href="https://theprime30.github.io/NymBoard/">NymBoard</a></li><li><a href="https://theprime30.github.io/NymRec/">NymRec</a></li><li><a href="https://theprime30.github.io/eveAI/">eveAI</a></li></ul></nav>
+<nav aria-label="More from Nym"><h3>More from Nym</h3><ul><li><a href="https://llc71.github.io/NymBrows/">NymBrows</a></li><li><a href="https://llc71.github.io/NymBoard/">NymBoard</a></li><li><a href="https://llc71.github.io/NymRec/">NymRec</a></li><li><a href="https://llc71.github.io/eveAI/">eveAI</a></li></ul></nav>
 <nav aria-label="NymLens"><h3>NymLens</h3><ul><li><a href="{DL}" rel="noopener">Download v{V}</a></li><li><a href="{REPO}/releases" rel="noopener">Release notes</a></li><li><a href="{REPO}/issues" rel="noopener">Report a bug</a></li><li><a href="{REPO}" rel="noopener">GitHub</a></li></ul></nav>
 <nav aria-label="Contact"><h3>Contact</h3><ul><li><a href="https://x.com/xos71" rel="noopener me">X @xos71</a></li><li><a href="https://www.instagram.com/_vexo69/" rel="noopener me">Instagram @_vexo69</a></li><li><a href="{MAIL}">xos71@hotmail.com</a></li></ul></nav>
 </div>
-<div class="legal"><span>© 2026 Nym. Made by ThePrime30.</span><span>Not affiliated with Google; Android is a trademark of Google LLC.</span></div>
+<div class="legal"><span>© 2026 Nym. Made by llc71.</span><span>Not affiliated with Google; Android is a trademark of Google LLC.</span></div>
 </div></footer>
 {SCRIPT}
 </body>
