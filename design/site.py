@@ -71,7 +71,7 @@ APPS = [
     ('nymrec', 'NymRec', 'High-refresh-rate screen recorder: up to 144 fps through Shizuku, root or ADB, with internal audio and a floating bubble.',
      'https://github.com/llc71/NymRec/releases/download/v1.2.1/NymRec-v1.2.1.apk', 'Download v1.2.1', 'https://llc71.github.io/NymRec/', 'https://github.com/llc71/NymRec'),
     ('eveai', 'NymAsk', 'Free AI, no API key needed: answers with live web search and numbered sources. Send a photo and ask about it.',
-     'https://github.com/llc71/NymAsk/releases/download/v2.1/NymAsk-v2.1.apk', 'Download 2.1', 'https://llc71.github.io/NymAsk/', 'https://github.com/llc71/NymAsk'),
+     'https://github.com/llc71/NymAsk/releases/download/v2.2/NymAsk-v2.2.apk', 'Download 2.2', 'https://llc71.github.io/NymAsk/', 'https://github.com/llc71/NymAsk'),
 ]
 
 ld = ('{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NymLens", "description": "%s", "url": "%s", '
